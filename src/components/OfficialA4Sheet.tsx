@@ -73,9 +73,27 @@ export const OfficialA4Sheet: React.FC<Props> = ({
               <QRCodeCanvas value={verifyUrl} size={86} />
               <div style={{ fontSize: '0.68rem', color: 'var(--muted)', marginTop: 2 }}>Scan to Verify</div>
             </div>
-            <div style={{ width: 108, height: 108, border: '3px dashed var(--red)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--red)', fontWeight: 900, fontSize: '0.72rem', textAlign: 'center' }}>
-              {stampUrl ? <img src={stampUrl} alt="Seal" style={{ width: '100%', height: '100%', objectFit: 'contain' }} /> : 'MCCOHASSO
-SEAL'}
+            <div
+              style={{
+                width: 108,
+                height: 108,
+                border: '3px dashed var(--red)',
+                borderRadius: '50%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: 'var(--red)',
+                fontWeight: 900,
+                fontSize: '0.72rem',
+                textAlign: 'center',
+                whiteSpace: 'pre-line'
+              }}
+            >
+              {stampUrl ? (
+                <img src={stampUrl} alt="Seal" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+              ) : (
+                'MCCOHASSO\nSEAL'
+              )}
             </div>
           </div>
         </div>
